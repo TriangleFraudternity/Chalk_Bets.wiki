@@ -1,6 +1,6 @@
 ![git_flow](https://github.com/TriangleFraudternity/Chalk_Bets/assets/10226719/2774ab02-96c8-4859-aa7d-d709ff997bf4)
 
-## Explaination
+## Explanation
 
 ### Main Branches
 
@@ -8,7 +8,7 @@ There are two branches which should exist indefinitely throughout development: `
 
 - All commits made to `master` should be considered individual releases and should be tagged as such. The `HEAD` (latest commit) of `master` should constitute code that is in a *production-ready* state. 
 
-- The `develop` branch holds all delievered development changes, and its `HEAD` constitutes the latest development changes. When a new commit to `master` is made, it gets merged by into `develop` so that development can stay in sync with the latest releases.
+- The `develop` branch holds all delivered development changes, and its `HEAD` constitutes the latest development changes. When a new commit to `master` is made, it gets merged by into `develop` so that development can stay in sync with the latest releases.
 
 ### Supporting Branches
 
@@ -27,5 +27,5 @@ Supporting branches aid in parallel development, ease in tracking features, prep
 #### Merging conventions
 
 - Commits made to `master` and `develop` require an approved PR.
-- In the event that a PR is blocked due to a merge conflict, and GitHub's autofix cannot remedy it, it the responsibility of the person who raised the PR to resolve conflicts.
+- In the event that a PR is blocked due to a merge conflict, and GitHub's auto fix cannot remedy it, it the responsibility of the person who raised the PR to resolve conflicts.
 - Delete supporting branches after merging.
