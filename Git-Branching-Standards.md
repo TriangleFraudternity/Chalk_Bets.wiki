@@ -29,3 +29,6 @@ Supporting branches aid in parallel development, ease in tracking features, prep
 - Commits made to `master` and `develop` require an approved PR.
 - In the event that a PR is blocked due to a merge conflict, and GitHub's auto fix cannot remedy it, it the responsibility of the person who raised the PR to resolve conflicts.
 - Delete supporting branches after merging.
+
+
+- Source: https://nvie.com/posts/a-successful-git-branching-model/
