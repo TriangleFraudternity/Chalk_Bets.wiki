@@ -1,5 +1,5 @@
-# Welcome to the Chalk Bets wiki!
+Welcome to the Chalk Bets wiki!
 
 ### Featured Pages:
 
-- [Git branching Standards](Git-Branching-Standards.md)
+- [Git branching Standards](Git-Branching-Standards)
