@@ -1,6 +1,6 @@
 # Git Branching Standards
 
-![Basic Git Flow](/img/git_flow.png)
+![git_flow](https://github.com/TriangleFraudternity/Chalk_Bets/assets/10226719/2774ab02-96c8-4859-aa7d-d709ff997bf4)
 
 ## Explaination
 
