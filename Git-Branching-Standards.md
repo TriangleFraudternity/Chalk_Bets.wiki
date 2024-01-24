@@ -12,7 +12,7 @@ There are two branches which should exist indefinitely throughout development: `
 
 ### Supporting Branches
 
-Supporting branches aid in parallel development, ease in tracking features, prepare for production releases, and to assist in quickly fixing live production problems. Unlike the main branches, these do not have an indefinitely and may be created, deleted or merged away. There are 3 supporting branches:
+Supporting branches aid in parallel development, ease in tracking features, prepare for production releases, and to assist in quickly fixing live production problems. Unlike the main branches, these do not have an indefinite lifetime and may be created, deleted or merged away. There are 3 types of supporting branches:
 
 - **Feature branches** - these branch off of `develop` and must be eventually merged back into `develop`. As its name suggests, these contain code changes relating to individual features.
 - **Release branches** - these branch off of `develop` and will eventually get merged into `master`, becoming a new release. Release branches allow for minor bug fixes and for preparation of meta-data prior to release.
