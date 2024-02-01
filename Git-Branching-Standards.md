@@ -22,7 +22,9 @@ Supporting branches aid in parallel development, ease in tracking features, prep
 
 #### Branch naming conventions
 
-- TBD
+For feature branches, or branches that correspond to issues, name your branch in the pattern `[number of your issue]-[your last name / github name]`
+
+For hotfix and release branches name them `hotfix-[app version]` and `release-[app version]`, respectively.
 
 #### Merging conventions
 
